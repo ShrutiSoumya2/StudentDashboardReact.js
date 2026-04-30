@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Playfair+Display:wght@600;700&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  min-height: 100vh;
+  background-color: #dce9f5;
+  background-image:
+    radial-gradient(ellipse 70% 50% at 15% -5%, #c2d8ef 0%, transparent 65%),
+    radial-gradient(ellipse 50% 40% at 85% 105%, #bdd4e8 0%, transparent 60%);
+  color: #1e2d3d;
+}
